@@ -1,0 +1,8 @@
+
+{
+  "name": "Caesar Salon for Men - Premium Barber",
+  "description": "A luxury barber shop experience website featuring a language toggle, interactive booking system, and AI-powered grooming consultation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
